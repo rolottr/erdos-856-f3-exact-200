@@ -1,0 +1,9 @@
+{
+  "problem": 856,
+  "k": 3,
+  "N_MAX": 200,
+  "exact_table_sha256": "428bd8f573403b82036acac2ebad9a5ee96535ee55ea862d1851eb554160e53c",
+  "proofs_gz_sha256": "1e2e07c72ff2dda86528d18adebc562f971d86b6afeee3682d0a880d43ad4e5f",
+  "impl_b_verify_sha256": "3f5e29cfd23c93c84f5354d5c9737f5d9f8b92067ce5fd70f238fed7478f4cfb",
+  "baseline88_sha256": "63c4121cbe89027d3d9cc694c6c6d564e98ee0dcff32c5ff0c230d3d457fa563"
+}
